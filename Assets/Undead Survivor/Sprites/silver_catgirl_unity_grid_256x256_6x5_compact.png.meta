@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 8d8a5647fd899a14f8a0a751e7b7b182
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4203013490437001824
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_0
+  - first:
+      213: 4348121836851277772
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_1
+  - first:
+      213: 6490808974649496060
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_2
+  - first:
+      213: -7376780228161647813
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_3
+  - first:
+      213: 6214737281937730234
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_4
+  - first:
+      213: -643720282206018749
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_5
+  - first:
+      213: -6749757258848512163
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_6
+  - first:
+      213: -972759881006715381
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_7
+  - first:
+      213: -5818499248464046652
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_8
+  - first:
+      213: 4602632612075915658
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_9
+  - first:
+      213: 4726345088054836805
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_10
+  - first:
+      213: -4516233169898713450
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_11
+  - first:
+      213: -8679049960890596367
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_12
+  - first:
+      213: -209426939124919714
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_13
+  - first:
+      213: 1531480165585098195
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_14
+  - first:
+      213: -3348996179876962980
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_15
+  - first:
+      213: -3677623794895309259
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_16
+  - first:
+      213: 7953133410388961736
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_17
+  - first:
+      213: -1774008957291220654
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_18
+  - first:
+      213: 7270407886947749516
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_19
+  - first:
+      213: 8468837273138009916
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_20
+  - first:
+      213: 6839747643306415522
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_21
+  - first:
+      213: 1135723664288074279
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_22
+  - first:
+      213: -8157419034336621462
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_23
+  - first:
+      213: 128085332606491851
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_24
+  - first:
+      213: 8135320343908903156
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_25
+  - first:
+      213: 5390732652059474465
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_26
+  - first:
+      213: 8616422074917327216
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_27
+  - first:
+      213: -5994811154719454138
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_28
+  - first:
+      213: -5518113205199742539
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_29
+  - first:
+      213: 4769163018514255070
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_30
+  - first:
+      213: 1018799188218207207
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_31
+  - first:
+      213: -7153925369488797120
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_32
+  - first:
+      213: 2686042167465177634
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_33
+  - first:
+      213: 5988079662330462263
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_34
+  - first:
+      213: 4319533753596961691
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_35
+  - first:
+      213: -535802534593469558
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_36
+  - first:
+      213: 6458694711885991852
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_37
+  - first:
+      213: 3443125483118339766
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_38
+  - first:
+      213: 1383728890444152649
+    second: silver_catgirl_unity_grid_256x256_6x5_compact_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1039
+        width: 150
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ade35cbf75eba5c0800000000000000
+      internalID: -4203013490437001824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1039
+        width: 151
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfa3a5f5c1a75c30800000000000000
+      internalID: 4348121836851277772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1039
+        width: 148
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf196e66f5cf31a50800000000000000
+      internalID: 6490808974649496060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_3
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1039
+        width: 146
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bcc42677960a990800000000000000
+      internalID: -7376780228161647813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_4
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1039
+        width: 138
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba664e71ae2f3650800000000000000
+      internalID: 6214737281937730234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_5
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1039
+        width: 123
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343656c50db0117f0800000000000000
+      internalID: -643720282206018749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 783
+        width: 122
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57583ae88b0452a0800000000000000
+      internalID: -6749757258848512163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_7
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 783
+        width: 151
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ee7d8ca001082f0800000000000000
+      internalID: -972759881006715381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_8
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 783
+        width: 151
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c55c61e2c9804fa0800000000000000
+      internalID: -5818499248464046652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_9
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 783
+        width: 151
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89c96299f5dfdf30800000000000000
+      internalID: 4602632612075915658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_10
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 783
+        width: 152
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ebb6bf0d9579140800000000000000
+      internalID: 4726345088054836805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_11
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 783
+        width: 145
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ec9592cdd1351c0800000000000000
+      internalID: -4516233169898713450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_12
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 527
+        width: 133
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f38f3d4b02dd8780800000000000000
+      internalID: -8679049960890596367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 527
+        width: 127
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52df07fe47f71df0800000000000000
+      internalID: -209426939124919714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_14
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 527
+        width: 172
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d59142b819e04510800000000000000
+      internalID: 1531480165585098195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_15
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 527
+        width: 176
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d1b48d7b9f581d0800000000000000
+      internalID: -3348996179876962980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_16
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 527
+        width: 177
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536bdb7b4a476fcc0800000000000000
+      internalID: -3677623794895309259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_17
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 527
+        width: 189
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9668103b43f5e60800000000000000
+      internalID: 7953133410388961736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_18
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 572
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251bb40a0447167e0800000000000000
+      internalID: -1774008957291220654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_19
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 612
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e08b1f37da5e460800000000000000
+      internalID: 7270407886947749516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_20
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 535
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c379afd41aa578570800000000000000
+      internalID: 8468837273138009916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_21
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 541
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a518983e3aabee50800000000000000
+      internalID: 6839747643306415522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 271
+        width: 235
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a45e4c7a6e2cf00800000000000000
+      internalID: 1135723664288074279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_23
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 273
+        width: 161
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c0b5eab960bce80800000000000000
+      internalID: -8157419034336621462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_24
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 271
+        width: 156
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc92fe6eec07c100800000000000000
+      internalID: 128085332606491851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_25
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 271
+        width: 192
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8e2b000c676e070800000000000000
+      internalID: 8135320343908903156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_26
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 381
+        width: 6
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aba1529cabfca40800000000000000
+      internalID: 5390732652059474465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_27
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 364
+        width: 8
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0711842b93ea39770800000000000000
+      internalID: 8616422074917327216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_28
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 271
+        width: 138
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cc56344072ecca0800000000000000
+      internalID: -5994811154719454138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_29
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 343
+        width: 20
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b95dada649bb63b0800000000000000
+      internalID: -5518113205199742539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_30
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 271
+        width: 151
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcc87a4f787f2240800000000000000
+      internalID: 4769163018514255070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_31
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 272
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebd33fb670832e00800000000000000
+      internalID: 1018799188218207207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_32
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 271
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04217f197c628bc90800000000000000
+      internalID: -7153925369488797120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_33
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 15
+        width: 150
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2227b7bbe1db64520800000000000000
+      internalID: 2686042167465177634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_34
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 42
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730c2f70abee91350800000000000000
+      internalID: 5988079662330462263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_35
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 15
+        width: 164
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93e472201112fb30800000000000000
+      internalID: 4319533753596961691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_36
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 15
+        width: 172
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a836dcffe627098f0800000000000000
+      internalID: -535802534593469558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_37
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 15
+        width: 214
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf88aeee94e1a950800000000000000
+      internalID: 6458694711885991852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_38
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 15
+        width: 228
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b62d5a626078cf20800000000000000
+      internalID: 3443125483118339766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_catgirl_unity_grid_256x256_6x5_compact_39
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 15
+        width: 233
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f7e54381ef33310800000000000000
+      internalID: 1383728890444152649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silver_catgirl_unity_grid_256x256_6x5_compact_0: -4203013490437001824
+      silver_catgirl_unity_grid_256x256_6x5_compact_1: 4348121836851277772
+      silver_catgirl_unity_grid_256x256_6x5_compact_10: 4726345088054836805
+      silver_catgirl_unity_grid_256x256_6x5_compact_11: -4516233169898713450
+      silver_catgirl_unity_grid_256x256_6x5_compact_12: -8679049960890596367
+      silver_catgirl_unity_grid_256x256_6x5_compact_13: -209426939124919714
+      silver_catgirl_unity_grid_256x256_6x5_compact_14: 1531480165585098195
+      silver_catgirl_unity_grid_256x256_6x5_compact_15: -3348996179876962980
+      silver_catgirl_unity_grid_256x256_6x5_compact_16: -3677623794895309259
+      silver_catgirl_unity_grid_256x256_6x5_compact_17: 7953133410388961736
+      silver_catgirl_unity_grid_256x256_6x5_compact_18: -1774008957291220654
+      silver_catgirl_unity_grid_256x256_6x5_compact_19: 7270407886947749516
+      silver_catgirl_unity_grid_256x256_6x5_compact_2: 6490808974649496060
+      silver_catgirl_unity_grid_256x256_6x5_compact_20: 8468837273138009916
+      silver_catgirl_unity_grid_256x256_6x5_compact_21: 6839747643306415522
+      silver_catgirl_unity_grid_256x256_6x5_compact_22: 1135723664288074279
+      silver_catgirl_unity_grid_256x256_6x5_compact_23: -8157419034336621462
+      silver_catgirl_unity_grid_256x256_6x5_compact_24: 128085332606491851
+      silver_catgirl_unity_grid_256x256_6x5_compact_25: 8135320343908903156
+      silver_catgirl_unity_grid_256x256_6x5_compact_26: 5390732652059474465
+      silver_catgirl_unity_grid_256x256_6x5_compact_27: 8616422074917327216
+      silver_catgirl_unity_grid_256x256_6x5_compact_28: -5994811154719454138
+      silver_catgirl_unity_grid_256x256_6x5_compact_29: -5518113205199742539
+      silver_catgirl_unity_grid_256x256_6x5_compact_3: -7376780228161647813
+      silver_catgirl_unity_grid_256x256_6x5_compact_30: 4769163018514255070
+      silver_catgirl_unity_grid_256x256_6x5_compact_31: 1018799188218207207
+      silver_catgirl_unity_grid_256x256_6x5_compact_32: -7153925369488797120
+      silver_catgirl_unity_grid_256x256_6x5_compact_33: 2686042167465177634
+      silver_catgirl_unity_grid_256x256_6x5_compact_34: 5988079662330462263
+      silver_catgirl_unity_grid_256x256_6x5_compact_35: 4319533753596961691
+      silver_catgirl_unity_grid_256x256_6x5_compact_36: -535802534593469558
+      silver_catgirl_unity_grid_256x256_6x5_compact_37: 6458694711885991852
+      silver_catgirl_unity_grid_256x256_6x5_compact_38: 3443125483118339766
+      silver_catgirl_unity_grid_256x256_6x5_compact_39: 1383728890444152649
+      silver_catgirl_unity_grid_256x256_6x5_compact_4: 6214737281937730234
+      silver_catgirl_unity_grid_256x256_6x5_compact_5: -643720282206018749
+      silver_catgirl_unity_grid_256x256_6x5_compact_6: -6749757258848512163
+      silver_catgirl_unity_grid_256x256_6x5_compact_7: -972759881006715381
+      silver_catgirl_unity_grid_256x256_6x5_compact_8: -5818499248464046652
+      silver_catgirl_unity_grid_256x256_6x5_compact_9: 4602632612075915658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
